@@ -7,6 +7,7 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── dl_model.py
 ├── extract.py
@@ -15,6 +16,7 @@
 ├── ppt_frames.py
 ├── ppt_frames2.py
 ├── probe2.py
+├── README.md
 ├── sheets.py
 ├── sheets2.py
 ├── transcribe.py
